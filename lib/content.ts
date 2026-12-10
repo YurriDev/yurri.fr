@@ -206,10 +206,20 @@ export const projects: Project[] = [
           "On y passe des appels rapides, on lance des sondages, on envoie des Needs avec sa position, et la direction gère les rôles, les grades et les permissions de chacun.",
         ],
         images: [
+          { src: "/img/flashfa/affiche-wut.jpg", caption: "L'affiche de lancement de WUT." },
           { src: "/img/flashfa/wut-annonce.jpg", caption: "L'annonce du passage des employés du Life Invader sur WUT." },
           { src: "/img/flashfa/wut-groupes.jpg", caption: "Groupes et channels, avec la création d'un channel par rôle." },
           { src: "/img/flashfa/wut-conversation.jpg", caption: "Conversation : sondages, pièces jointes et Needs avec position." },
           { src: "/img/flashfa/wut-membres.jpg", caption: "Membres, rôles, permissions, Needs et couleurs des grades." },
+        ],
+      },
+      {
+        title: "Affiches",
+        body: ["Pour chaque événement ou nouveauté, je crée l'affiche qui l'annonce sur les réseaux du serveur."],
+        images: [
+          { src: "/img/flashfa/affiche-calendrier.jpg", caption: "Le calendrier de l'Avent de FlashFA." },
+          { src: "/img/flashfa/affiche-pere-noel.jpg", caption: "Le Marché de Noël : écrire au Père Noël." },
+          { src: "/img/flashfa/affiche-sites.jpg", caption: "La présentation des sites du S.A.S.P, du gouvernement et du SAMC." },
         ],
       },
       {
