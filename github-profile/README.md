@@ -1,4 +1,4 @@
-<img src="./banner.svg?v=2" alt="Mathias (Yurri), designer d'interfaces & développeur" width="100%">
+<img src="./banniere.svg" alt="Mathias (Yurri), designer d'interfaces & développeur" width="100%">
 
 ### salut / hello
 
