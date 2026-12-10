@@ -18,7 +18,7 @@ Moi c'est **Mathias (Yurri)**, designer d'interfaces & développeur autodidacte,
 
 ---
 
-### badges (oui, je sais)
+### badges
 
 ![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white)
 ![React](https://img.shields.io/badge/React-%2361DAFB.svg?style=flat&logo=react&logoColor=black)
