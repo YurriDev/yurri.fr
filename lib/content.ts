@@ -215,11 +215,12 @@ export const journey = [
   { when: "React, Node.js", title: "Passage au web", place: "Autodidacte", text: "Je passe à React pour développer des applications pour les serveurs FiveM, et j'héberge tout moi-même." },
   { when: "2020 – 2021", title: "Modding et code", place: "Broke Protocol · Unity", text: "Je passe du mapping au modding sous Unity, puis au code : C#, mon premier langage, puis Node.js." },
   { when: "2019", title: "Fondateur de Rockford", place: "Broke Protocol", text: "Je commence par le mapping et je fonde Rockford, un serveur RP que je tiendrai pendant cinq ans, jusqu'à début 2025." },
+  { when: "2018 – 2020", title: "Créateur de serveurs Minecraft", place: "Minecraft", text: "Après des années en joueur, je crée mes propres serveurs : RP, PvP faction. Je gère aussi des équipes de modération sur plusieurs serveurs et communautés. C'est là que naît mon envie de créer." },
 ];
 
 export const softSkills = [
   { title: "Autodidacte", text: "Pas de diplôme : j'ai arrêté l'école tôt et tout appris en construisant, du mapping au code." },
   { title: "De A à Z", text: "Je dessine l'interface, je code le front et le back, et je l'héberge sur mon propre serveur." },
-  { title: "Faire vivre une communauté", text: "Cinq ans à tenir Rockford m'ont appris à animer, modérer et livrer pour de vrais joueurs." },
+  { title: "Faire vivre une communauté", text: "De la modération sur Minecraft à cinq ans à tenir Rockford : j'ai appris à animer, modérer et livrer pour de vrais joueurs." },
   { title: "Le sens du visuel", text: "Entre Figma et l'équipe créative de FlashFA, je soigne ce qu'on voit autant que ce qui tourne." },
 ];

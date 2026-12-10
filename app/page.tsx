@@ -133,8 +133,10 @@ export default function Home() {
           <div className="prose-yurri text-lg leading-relaxed text-foreground/80">
             <h2 className="mb-6 text-[38px] font-semibold tracking-tight text-foreground"><span className="hl !ml-0">À propos</span> de moi</h2>
             <p>
-              Je m'appelle {me.name}, on m'appelle {me.alias}, et j'ai {me.age} ans. Tout a commencé en 2019 sur <b>Broke Protocol</b>,
-              un jeu bac à sable développé par un dev indé : d'abord le mapping, puis le modding sous Unity, puis le code.
+              Je m'appelle {me.name}, on m'appelle {me.alias}, et j'ai {me.age} ans. Tout a commencé vers 2018 sur <b>Minecraft</b> : je créais
+              mes propres serveurs, RP et PvP faction, et je gérais des équipes de modération sur plusieurs communautés. En 2019,
+              je passe à <b>Broke Protocol</b>, un jeu bac à sable développé par un dev indé : d'abord le mapping, puis le modding
+              sous Unity, puis le code.
             </p>
             <p>
               J'ai arrêté l'école tôt : tout ce que je sais, je l'ai appris en construisant. Je vibe code, mais avec de vraies

@@ -4,7 +4,7 @@ import { journey, links, me, projects, skills, softSkills } from "@/lib/content"
 
 export const metadata: Metadata = { title: `CV - ${me.name} (${me.alias})` };
 
-const cvProjects = ["lifeinvader", "ponsonbys", "vespucci", "rockford", "flashfa-creatif", "serveur-maison"].map(
+const cvProjects = ["lifeinvader", "ponsonbys", "vespucci", "rockford", "flashfa-creatif"].map(
   (s) => projects.find((p) => p.slug === s)!,
 );
 
@@ -32,7 +32,7 @@ export default function CV() {
         </header>
 
         <p className="mt-6 text-[10.5pt] leading-relaxed text-foreground/85">
-          Autodidacte depuis 2019 : mapping, modding, puis code sur Broke Protocol. Aujourd'hui je dessine des interfaces sur
+          Autodidacte depuis 2018 : serveurs Minecraft, puis mapping, modding et code sur Broke Protocol. Aujourd'hui je dessine des interfaces sur
           Figma, je les code en React et Node.js, et je les héberge sur mon propre serveur. Membre de l'équipe créative de
           FlashFA.
         </p>
@@ -40,7 +40,7 @@ export default function CV() {
         <div className="mt-6 grid grid-cols-[1fr_62mm] gap-8">
           <div>
             <h2 className="cv-h">Projets</h2>
-            <ul className="space-y-3">
+            <ul className="space-y-2">
               {cvProjects.map((p) => (
                 <li key={p.slug}>
                   <p className="text-[10.5pt] font-semibold">
@@ -51,8 +51,8 @@ export default function CV() {
               ))}
             </ul>
 
-            <h2 className="cv-h mt-6">Parcours</h2>
-            <ul className="space-y-2.5">
+            <h2 className="cv-h mt-5">Parcours</h2>
+            <ul className="space-y-2">
               {journey.map((j) => (
                 <li key={j.title} className="grid grid-cols-[24mm_1fr] gap-3">
                   <span className="text-[9pt] font-semibold text-primary">{j.when}</span>
