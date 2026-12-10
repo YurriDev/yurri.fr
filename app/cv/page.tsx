@@ -8,7 +8,7 @@ const cvProjects = ["lifeinvader", "ponsonbys", "vespucci", "rockford", "flashfa
   (s) => projects.find((p) => p.slug === s)!,
 );
 
-// Une page A4 : Ctrl+P > Enregistrer en PDF (marges : aucune, graphiques d arrière-plan cochés) donne public/cv.pdf.
+// Une page A4, imprimée dans public/cv.pdf avec Chrome headless (commande dans le README).
 export default function CV() {
   return (
     <main className="cv mx-auto my-10 overflow-hidden bg-background shadow-2xl print:my-0 print:shadow-none">

@@ -34,7 +34,7 @@ function Footer() {
       </p>
       <div className="mt-6 flex flex-wrap gap-2">
         <a className="btn btn-primary" href={`mailto:${me.email}`}>M'écrire</a>
-        <a className="btn btn-ghost" href="/cv/">Télécharger mon CV</a>
+        <a className="btn btn-ghost" href="/cv.pdf" download="CV Mathias (Yurri).pdf">Télécharger mon CV</a>
         <a className="btn btn-ghost" href={links.discord}>Discord · {me.discordUser}</a>
         <a className="btn btn-ghost" href={links.github}>GitHub</a>
         <a className="btn btn-ghost" href={links.twitch}>Twitch</a>

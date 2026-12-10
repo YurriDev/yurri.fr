@@ -52,7 +52,7 @@ export default function Home() {
         </p>
         <div className="relative mt-7 flex flex-wrap justify-center gap-2.5">
           <Link href="/projects/" className="btn rounded-full ring-1 ring-foreground/25 hover:ring-foreground/50"><LayoutGrid size={18} />Projets</Link>
-          <a href="/cv/" className="btn btn-primary rounded-full"><FileText size={18} />Voir mon CV</a>
+          <a href="/cv.pdf" target="_blank" className="btn btn-primary rounded-full"><FileText size={18} />Voir mon CV</a>
           <a href={links.github} className="btn rounded-full ring-1 ring-foreground/25 hover:ring-foreground/50">
             <img src="https://cdn.simpleicons.org/github/1c1a4a" alt="" className="size-[18px]" />GitHub
           </a>
