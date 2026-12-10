@@ -47,6 +47,12 @@ export default async function ProjectPage({ params }: Props) {
                 <figcaption className="mt-2 text-sm text-foreground/60">{img.caption}</figcaption>
               </figure>
             ))}
+            {s.videos?.map((v) => (
+              <figure key={v.src} className="mt-6">
+                <video src={v.src} poster={v.poster} controls preload="none" playsInline className="w-full rounded-2xl bg-black ring-1 ring-foreground/10" />
+                <figcaption className="mt-2 text-sm text-foreground/60">{v.caption}</figcaption>
+              </figure>
+            ))}
           </section>
         ))}
       </article>

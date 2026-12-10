@@ -19,7 +19,12 @@ export const links = {
   workshop: "https://steamcommunity.com/profiles/76561199101496475/myworkshopfiles/",
 };
 
-export type Section = { title: string; body: string[]; images?: { src: string; caption: string }[] };
+export type Section = {
+  title: string;
+  body: string[];
+  images?: { src: string; caption: string }[];
+  videos?: { src: string; poster: string; caption: string }[];
+};
 
 export type Project = {
   slug: string;
@@ -184,17 +189,36 @@ export const projects: Project[] = [
   {
     slug: "flashfa-creatif",
     name: "Visuels FlashFA",
-    tagline: "Visuels et trailers pour FlashFA",
+    tagline: "Apps, visuels et trailers pour FlashFA",
     category: "Équipe créative",
     when: "Aujourd'hui",
-    disciplines: ["Graphisme", "Montage vidéo"],
+    logo: "/img/apps/flashfa.png",
+    brand: "linear-gradient(135deg,#d6151d,#4a0710)",
+    disciplines: ["Design d'interfaces", "Graphisme", "Montage vidéo"],
     tools: ["Figma", "CapCut"],
     intro:
-      "Je fais partie de l'équipe créative de FlashFA, un serveur GTA RP sur FiveM. Je produis énormément de visuels, et les trailers du serveur.",
+      "Je fais partie de l'équipe créative de FlashFA, un serveur GTA RP sur FiveM. Je dessine des applications pour le téléphone en jeu, je produis énormément de visuels et je monte les trailers du serveur.",
     sections: [
       {
-        title: "Galerie",
-        body: ["Une sélection de visuels arrive très bientôt ici."],
+        title: "WUT, la messagerie des entreprises",
+        body: [
+          "WUT est une application que j'ai conçue sur Figma pour le téléphone en jeu : chaque entreprise du serveur y retrouve ses membres, ses groupes et ses channels, au lieu d'un simple groupe de discussion.",
+          "On y passe des appels rapides, on lance des sondages, on envoie des Needs avec sa position, et la direction gère les rôles, les grades et les permissions de chacun.",
+        ],
+        images: [
+          { src: "/img/flashfa/wut-annonce.jpg", caption: "L'annonce du passage des employés du Life Invader sur WUT." },
+          { src: "/img/flashfa/wut-groupes.jpg", caption: "Groupes et channels, avec la création d'un channel par rôle." },
+          { src: "/img/flashfa/wut-conversation.jpg", caption: "Conversation : sondages, pièces jointes et Needs avec position." },
+          { src: "/img/flashfa/wut-membres.jpg", caption: "Membres, rôles, permissions, Needs et couleurs des grades." },
+        ],
+      },
+      {
+        title: "Trailers",
+        body: ["Je monte les trailers des mises à jour du serveur, de la capture en jeu jusqu'au montage final."],
+        videos: [
+          { src: "/video/flashfa-september.mp4", poster: "/video/flashfa-september.jpg", caption: "Trailer de la September Update." },
+          { src: "/video/flashfa-vip.mp4", poster: "/video/flashfa-vip.jpg", caption: "Trailer du VIP+." },
+        ],
       },
     ],
   },
