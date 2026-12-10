@@ -14,7 +14,7 @@
     <path d="M1460 0 Q1470 60 1530 64 M1330 0 Q1360 120 1480 128 M1200 0 Q1250 180 1430 196 M1070 0 Q1140 240 1380 268 M960 0 Q1040 300 1330 340"/>
   </g>
   <text x="96" y="160" font-family="IBM Plex Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="40" fill="#1c1a4a" fill-opacity=".7">Enchanté, moi c'est Mathias (Yurri),</text>
-  <rect x="88" y="196" width="760" height="96" rx="14" fill="url(#hl)"/>
-  <text x="114" y="268" font-family="Instrument Serif, Georgia, Times New Roman, serif" font-style="italic" font-size="68" fill="#fff">designer d'interfaces &amp; développeur</text>
+  <rect x="88" y="196" width="1010" height="96" rx="14" fill="url(#hl)"/>
+  <text x="112" y="264" textLength="960" lengthAdjust="spacingAndGlyphs" font-family="Instrument Serif, Georgia, Times New Roman, serif" font-style="italic" font-size="58" fill="#fff">designer d'interfaces &amp; développeur</text>
   <text x="96" y="348" font-family="IBM Plex Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#1c1a4a" fill-opacity=".6">yurri.fr  ·  Figma  ·  React  ·  Node.js  ·  FiveM</text>
 </svg>
