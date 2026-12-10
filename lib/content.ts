@@ -32,6 +32,7 @@ export type Project = {
   url?: string;
   screen?: ScreenName;
   brand?: string;
+  logo?: string;
   intro: string;
   sections: Section[];
 };
@@ -122,7 +123,9 @@ export const projects: Project[] = [
     tagline: "Mon serveur RP sur Broke Protocol",
     category: "Projet perso · Fondateur",
     when: "2019 – début 2025",
-    disciplines: ["Mapping", "Modding", "Développement", "Communauté"],
+    logo: "/img/rockford-logo.png",
+    brand: "linear-gradient(135deg,#d6151d,#5c0a12)",
+    disciplines: ["Mapping", "Modding", "Design d'interfaces", "Développement", "Communauté"],
     tools: ["Unity", "C#", "Node.js"],
     intro:
       "Rockford, c'est le serveur RP que j'ai fondé et tenu pendant cinq ans, jusqu'à début 2025, sur Broke Protocol, un jeu bac à sable développé par un dev indé. C'est là que tout a commencé pour moi.",
@@ -132,6 +135,22 @@ export const projects: Project[] = [
         body: [
           "J'ai commencé par le mapping en 2019. Vers 2020-2021, je suis passé au modding sous Unity, puis au code.",
           "C'est sur Rockford que j'ai appris le C#, mon tout premier langage, puis Node.js. C'est ce serveur qui m'a orienté vers le développement.",
+        ],
+      },
+      {
+        title: "Les interfaces du serveur",
+        body: [
+          "J'ai dessiné toute l'identité de Rockford, du logo au launcher, puis chaque écran que les joueurs voient en jeu : connexion, menus, banque, GPS, outils de modération.",
+        ],
+        images: [
+          { src: "/img/rockford/launcher.jpg", caption: "Le launcher Rockford : menu principal, notes de mise à jour et réseaux." },
+          { src: "/img/rockford/connexion.jpg", caption: "La connexion et la création de personnage en jeu." },
+          { src: "/img/rockford/menu.jpg", caption: "Le menu pause : carte, paramètres, touches et boutique." },
+          { src: "/img/rockford/banque.jpg", caption: "La Rockford Banque en jeu : carte, retrait et dépôt." },
+          { src: "/img/rockford/banque-app.jpg", caption: "L'espace bancaire : transactions et virements." },
+          { src: "/img/rockford/gps.jpg", caption: "Le GPS de la ville et ses points d'intérêt." },
+          { src: "/img/rockford/staff.jpg", caption: "Le menu staff pour la modération." },
+          { src: "/img/rockford/coma.jpg", caption: "L'écran de coma, avant la réapparition." },
         ],
       },
       {

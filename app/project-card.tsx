@@ -10,6 +10,8 @@ export function Cover({ p, className = "", phone = 220 }: { p: Project; classNam
     <div className={`relative flex justify-center overflow-hidden ${className}`} style={{ background: p.brand ?? fallback }}>
       {p.screen ? (
         <Phone screen={p.screen} width={phone} className="mt-[8%]" />
+      ) : p.logo ? (
+        <img src={p.logo} alt={p.name} className="h-[55%] self-center object-contain" />
       ) : (
         <span className="self-center font-serif text-4xl text-white/95 italic">{p.name}</span>
       )}
