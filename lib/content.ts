@@ -272,7 +272,7 @@ export const journey = [
 ];
 
 export const softSkills = [
-  { title: "Autodidacte", text: "Pas de diplôme : j'ai arrêté l'école tôt et tout appris en construisant, du mapping au code." },
+  { title: "Autodidacte", text: "Pas de diplôme : j'ai arrêté l'école tôt et tout appris en construisant divers projets, du mapping au code." },
   { title: "De A à Z", text: "Je dessine l'interface, je code le front et le back, et je l'héberge sur mon propre serveur." },
   { title: "Faire vivre une communauté", text: "De la modération sur Minecraft à cinq ans à tenir Rockford : j'ai appris à animer, modérer et livrer pour de vrais joueurs." },
   { title: "Le sens du visuel", text: "Entre Figma et l'équipe créative de FlashFA, je soigne ce qu'on voit autant que ce qui tourne." },
