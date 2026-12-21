@@ -7,7 +7,7 @@ export const me = {
   age: 19,
   place: "l'Aisne",
   role: "designer d'interfaces & développeur",
-  email: "mathiastl70278@gmail.com",
+  email: "mathiastl0278@gmail.com",
   discordUser: "yurri",
 };
 
