@@ -18,7 +18,7 @@ export function Nav() {
     <header className="sticky top-3 z-30 flex justify-center px-3 print:hidden">
       <nav className="flex items-center gap-1 rounded-full bg-white/90 p-1.5 shadow-[0_6px_24px_-8px_rgba(18,48,42,.25)] ring-1 ring-foreground/5 backdrop-blur-md">
         <Link href="/" aria-label="Accueil" className="mr-1">
-          <img src="/img/pdp.jpg" alt="" className="size-9 rounded-full object-cover" />
+          <img src="/img/photo-profil.jpg" alt="" className="size-9 rounded-full object-cover" />
         </Link>
         {items.map(({ href, label, icon: Icon }) => (
           <Link

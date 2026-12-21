@@ -60,7 +60,7 @@ function LifeInvaderScreen() {
         <StatusBar dark />
         <div className="flex items-center justify-between px-5 pt-2">
           <span className="text-[22px] tracking-tight text-white"><b className="font-extrabold">Life</b>Invader</span>
-          <img src="/img/pdp.jpg" alt="" className="size-10 rounded-full object-cover" />
+          <img src="/img/photo-profil.jpg" alt="" className="size-10 rounded-full object-cover" />
         </div>
         <p className="mt-6 px-5 text-[15px] text-white/80">Salut Yurri,</p>
         <p className="px-5 text-[30px] leading-[1.1] font-extrabold tracking-tight text-white">Tes demandes au Life Invader</p>

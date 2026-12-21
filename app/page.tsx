@@ -33,7 +33,7 @@ export default function Home() {
         </div>
 
         <div className="relative mx-auto w-fit">
-          <img src="/img/pdp.jpg" alt="Ma photo de profil : un homme qui rit, lunettes teintées et costume beige" className="size-[200px] rounded-full object-cover shadow-[0_20px_50px_-20px_rgba(15,122,67,.6)] ring-[6px] ring-white" />
+          <img src="/img/photo-profil.jpg" alt="Ma photo de profil : un homme qui rit, lunettes teintées et costume beige" className="size-[200px] rounded-full object-cover shadow-[0_20px_50px_-20px_rgba(15,122,67,.6)] ring-[6px] ring-white" />
           <p className="polaroid absolute top-6 left-[calc(100%-10px)] w-[170px] rotate-6 !p-2.5 text-left text-[13px] leading-snug max-sm:hidden">
             <span className="font-serif text-lg text-primary italic">Vous vous doutez bien,</span> ce n'est pas moi..
           </p>
@@ -144,7 +144,7 @@ export default function Home() {
             </p>
           </div>
           <figure className="polaroid mx-auto w-full max-w-sm rotate-3">
-            <img src="/img/pdp.jpg" alt="" className="aspect-[4/3] w-full rounded-xl object-cover" />
+            <img src="/img/photo-profil.jpg" alt="" className="aspect-[4/3] w-full rounded-xl object-cover" />
             <figcaption className="mt-3 text-[15px] text-foreground/70">
               C'est moi, ça ! Bon, non. Mais c'est ma photo de profil partout, alors autant qu'elle serve ici aussi.
             </figcaption>
