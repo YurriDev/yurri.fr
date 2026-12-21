@@ -129,7 +129,7 @@ export const projects: Project[] = [
     category: "Projet perso · Fondateur",
     when: "2019 – début 2025",
     logo: "/img/rockford-logo.png",
-    brand: "linear-gradient(135deg,#d6151d,#5c0a12)",
+    brand: "linear-gradient(135deg,#0f7a43,#08331f)",
     disciplines: ["Mapping", "Modding", "Design d'interfaces", "Développement", "Communauté"],
     tools: ["Unity", "C#", "Node.js"],
     intro:

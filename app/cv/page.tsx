@@ -12,7 +12,7 @@ const cvProjects = ["lifeinvader", "ponsonbys", "vespucci", "rockford", "flashfa
 export default function CV() {
   return (
     <main className="cv mx-auto my-10 overflow-hidden bg-background shadow-2xl print:my-0 print:shadow-none">
-      <div className="h-full bg-[linear-gradient(180deg,#ec8f86_0%,#f3cbc4_22%,#f3e7e4_40%)] px-[14mm] py-[12mm]">
+      <div className="h-full bg-[linear-gradient(180deg,#8fcfa8_0%,#c4e6d1_22%,#e6f2ea_40%)] px-[14mm] py-[12mm]">
         <header className="flex items-center gap-5">
           <img src="/img/pdp.jpg" alt="" className="size-20 rounded-2xl object-cover ring-4 ring-white" />
           <div>

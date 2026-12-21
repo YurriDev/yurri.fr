@@ -1,10 +1,10 @@
 @import "tailwindcss";
 
 @theme {
-  --color-background: #fbf7f6;
-  --color-foreground: #1c1a4a;
-  --color-primary: #d6151d;
-  --color-navy: #1f3a93;
+  --color-background: #f6faf7;
+  --color-foreground: #12302a;
+  --color-primary: #0f7a43;
+  --color-navy: #0b4f4a;
   --font-sans: var(--font-plex), system-ui, sans-serif;
   --font-serif: var(--font-serif-it), Georgia, serif;
 }
@@ -13,19 +13,19 @@ html { scroll-behavior: smooth; }
 
 body { @apply bg-background text-foreground antialiased overflow-x-hidden; }
 
-/* Le dégradé « ciel rouge » en haut de chaque page */
+/* Le dégradé « ciel vert » en haut de chaque page */
 .gradient-bg {
   position: fixed; inset: 0 0 auto 0; height: 40%; z-index: -1; pointer-events: none;
-  background: linear-gradient(180deg, #f7d9d5 0%, #fbf7f6 100%);
+  background: linear-gradient(180deg, #cfeada 0%, #f6faf7 100%);
 }
 
 /* Pastille italique en dégradé pour les mots clés */
 .hl {
   display: inline-block; margin: 0 .2em; padding: .18em .45em .12em; border-radius: 7px;
   font-family: var(--font-serif); font-style: italic; letter-spacing: -.01em; line-height: 1;
-  color: #fff; background: linear-gradient(92deg, #d6151d 50%, #ff6b57 100%);
+  color: #fff; background: linear-gradient(92deg, #0f7a43 50%, #2fa866 100%);
 }
-.chip { @apply inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1 text-sm font-medium; color: var(--color-primary); background: rgb(214 21 29 / .12); }
+.chip { @apply inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1 text-sm font-medium; color: var(--color-primary); background: rgb(15 122 67 / .12); }
 
 .link { @apply font-semibold underline-offset-[3px] hover:underline; color: var(--color-primary); }
 
@@ -47,13 +47,13 @@ h2.title { @apply text-[28px] leading-tight font-semibold tracking-tight; }
 .cv { width: 210mm; height: 297mm; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
 .cv-h { @apply mb-2.5 border-b border-primary/25 pb-1 text-[11pt] font-semibold tracking-wide text-primary uppercase; }
 @page { size: A4; margin: 0; }
-@media print { .gradient-bg { display: none; } body { background: #f3e7e4; } }
+@media print { .gradient-bg { display: none; } body { background: #e6f2ea; } }
 
-/* Pastille claire : mot clé en italique rouge sur fond rosé */
+/* Pastille claire : mot clé en italique verte sur fond vert pâle */
 .hl-light {
   display: inline-block; margin: 0 .15em; padding: .18em .4em .12em; border-radius: 7px;
   font-family: var(--font-serif); font-style: italic; line-height: 1;
-  color: var(--color-primary); background: rgb(214 21 29 / .1);
+  color: var(--color-primary); background: rgb(15 122 67 / .1);
 }
 /* Carte photo inclinée, façon polaroid */
-.polaroid { @apply rounded-2xl bg-white p-3 pb-4 shadow-[0_12px_40px_-16px_rgba(28,26,74,.35)] ring-1 ring-foreground/10; }
+.polaroid { @apply rounded-2xl bg-white p-3 pb-4 shadow-[0_12px_40px_-16px_rgba(18,48,42,.35)] ring-1 ring-foreground/10; }

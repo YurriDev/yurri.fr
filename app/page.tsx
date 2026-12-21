@@ -33,7 +33,7 @@ export default function Home() {
         </div>
 
         <div className="relative mx-auto w-fit">
-          <img src="/img/pdp.jpg" alt="Ma photo de profil : Spider-Man endormi dans le métro" className="size-[200px] rounded-full object-cover shadow-[0_20px_50px_-20px_rgba(214,21,29,.6)] ring-[6px] ring-white" />
+          <img src="/img/pdp.jpg" alt="Ma photo de profil : Spider-Man endormi dans le métro" className="size-[200px] rounded-full object-cover shadow-[0_20px_50px_-20px_rgba(15,122,67,.6)] ring-[6px] ring-white" />
           <p className="polaroid absolute top-6 left-[calc(100%-10px)] w-[170px] rotate-6 !p-2.5 text-left text-[13px] leading-snug max-sm:hidden">
             <span className="font-serif text-lg text-primary italic">Psst,</span> ce n'est pas moi. Je ne suis pas du genre à me montrer : c'est juste ma photo de profil.
           </p>
@@ -54,7 +54,7 @@ export default function Home() {
           <Link href="/projects/" className="btn rounded-full ring-1 ring-foreground/25 hover:ring-foreground/50"><LayoutGrid size={18} />Projets</Link>
           <a href="/cv.pdf" target="_blank" className="btn btn-primary rounded-full"><FileText size={18} />Voir mon CV</a>
           <a href={links.github} className="btn rounded-full ring-1 ring-foreground/25 hover:ring-foreground/50">
-            <img src="https://cdn.simpleicons.org/github/1c1a4a" alt="" className="size-[18px]" />GitHub
+            <img src="https://cdn.simpleicons.org/github/12302a" alt="" className="size-[18px]" />GitHub
           </a>
         </div>
 

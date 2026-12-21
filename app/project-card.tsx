@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Project } from "@/lib/content";
 import { Phone } from "./mockups";
 
-const fallback = "linear-gradient(135deg,#d6151d,#7a0d24 55%,#1f3a93)";
+const fallback = "linear-gradient(135deg,#0f7a43,#0b4f4a 55%,#12302a)";
 
 // Visuel d'un projet : la maquette codée de l'app sur la couleur de la marque, sinon le nom sur un dégradé.
 export function Cover({ p, className = "", phone = 220 }: { p: Project; className?: string; phone?: number }) {
@@ -23,7 +23,7 @@ export function ProjectCard({ p }: { p: Project }) {
   return (
     <Link
       href={`/projects/${p.slug}/`}
-      className="group grid overflow-hidden rounded-2xl border border-foreground/10 bg-white transition-shadow hover:shadow-[0_8px_30px_-12px_rgba(28,26,74,.25)] sm:grid-cols-[230px_1fr]"
+      className="group grid overflow-hidden rounded-2xl border border-foreground/10 bg-white transition-shadow hover:shadow-[0_8px_30px_-12px_rgba(18,48,42,.25)] sm:grid-cols-[230px_1fr]"
     >
       <Cover p={p} phone={150} className="h-[150px]" />
       <div className="flex flex-col justify-center gap-1 p-4 sm:px-5">
