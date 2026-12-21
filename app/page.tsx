@@ -33,9 +33,9 @@ export default function Home() {
         </div>
 
         <div className="relative mx-auto w-fit">
-          <img src="/img/pdp.jpg" alt="Ma photo de profil : Spider-Man endormi dans le métro" className="size-[200px] rounded-full object-cover shadow-[0_20px_50px_-20px_rgba(15,122,67,.6)] ring-[6px] ring-white" />
+          <img src="/img/pdp.jpg" alt="Ma photo de profil : un homme qui rit, lunettes teintées et costume beige" className="size-[200px] rounded-full object-cover shadow-[0_20px_50px_-20px_rgba(15,122,67,.6)] ring-[6px] ring-white" />
           <p className="polaroid absolute top-6 left-[calc(100%-10px)] w-[170px] rotate-6 !p-2.5 text-left text-[13px] leading-snug max-sm:hidden">
-            <span className="font-serif text-lg text-primary italic">Psst,</span> ce n'est pas moi. Je ne suis pas du genre à me montrer : c'est juste ma photo de profil.
+            <span className="font-serif text-lg text-primary italic">Vous vous doutez bien,</span> ce n'est pas moi..
           </p>
         </div>
 
